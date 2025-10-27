@@ -1,0 +1,5 @@
+{
+  "name": "Brand Identity Generator",
+  "description": "A comprehensive Brand Identity Generator. Users describe their company mission, and the app generates a 'Brand Bible' dashboard containing: a primary logo, secondary marks, a color palette, and font pairings. It also includes an AI chatbot for brand strategy questions.",
+  "requestFramePermissions": []
+}
